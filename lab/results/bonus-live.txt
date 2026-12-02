@@ -1,0 +1,11 @@
+Synthetic two-session demo | openai gpt-4o-mini
+BaselineAgent offline teach Đã ghi nhận. | provider tokens 0 0
+BaselineAgent offline ask Chưa có thông tin để trả lời. | provider tokens 0 0
+BaselineAgent live teach Chào Hải Miên! Bạn có điều gì muốn chia sẻ hoặc hỏi không? | provider tokens 55 17
+BaselineAgent live ask Xin lỗi, mình không biết tên của bạn. | provider tokens 52 10
+AdvancedAgent offline teach Đã ghi nhận. | provider tokens 0 0
+AdvancedAgent offline ask Tên: Hải Miên. | provider tokens 0 0
+AdvancedAgent live teach Chào Hải Miên! Bạn cần giúp gì hôm nay? | provider tokens 70 13
+AdvancedAgent live ask Bạn tên là Hải Miên. | provider tokens 67 7
+Provider total (input, output): 244 47
+Estimated USD at 0.15/0.60 per million tokens: 0.000065

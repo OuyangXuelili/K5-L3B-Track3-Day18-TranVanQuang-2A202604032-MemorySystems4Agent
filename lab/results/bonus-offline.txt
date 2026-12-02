@@ -1,0 +1,6 @@
+threshold=0.4 | tentative location=Hội An | confirmed name=Hạ Vy
+threshold=0.7 | tentative location=None | confirmed name=Hạ Vy
+.ttl=0 | refreshed location=Hội An | after 3 turns=Hội An | confirmed name=Hạ Vy
+ttl=3 | refreshed location=Hội An | after 3 turns=None | confirmed name=Hạ Vy
+.
+2 passed, 6 deselected in 0.46s
